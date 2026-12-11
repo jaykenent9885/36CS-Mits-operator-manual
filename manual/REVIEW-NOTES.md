@@ -33,7 +33,7 @@ Page numbers refer to the printed page numbers in the original PDF.
 
 | # | Section | Issue |
 |:-:|:--|:--|
-| 13 | 1.5.1 Hazard diagram (p. 7) | The callout numbers in the drawing are broken Word field codes ("eq \o\ac(○,1)" instead of ①). The drawing should be re-exported from the source file. |
+| 13 | 1.5.1 Hazard diagram (p. 7) | The callout numbers in the original drawing were broken Word field codes ("eq \o\ac(○,1)"). **Fixed:** replaced with clean circled numbers. Two labels in the original were cut off at the page edge (only "eq" was visible), so hazards 6, 7, and 13 have no number on the drawing. The lower-right ③ has no arrow, as in the original. A fresh export from the source drawing would be best. |
 | 14 | 8. Hydraulic system (p. 59) | The hydraulic diagram runs off the page in the original, so only part of it is visible. A complete drawing is needed. |
 | 15 | 6.1.2 Warm-up (p. 42) | "Minimum 10 minutes" total, but four speed steps at "10 min each" adds up to 40 minutes. Which is correct? |
 | 16 | 6.2.2 Mode dial (p. 47–48) | The MEM position is described as "Execute program of one system only" and AUTO as "Execute part program stored in memory". The pairing looks reversed or unclear; EDIT is described as "only works in Fanuc", which is odd for a Mitsubishi manual. |
