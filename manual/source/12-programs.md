@@ -800,4 +800,4 @@ M99 - Back to Main program
 | Date | Edition | Contents |
 |:-----------|:----:|:---------------------------------------------------------|
 | May 2024 | 1.0 | First edition |
-| December 2026 | 1.1 | Editorial revision: language, grammar, and formatting cleaned up; no technical changes |
+| December 2026 | 1.1 | Editorial revision: language, grammar, and formatting cleaned up. Corrected air pressure (0.6 MPa), coolant tank capacity (280 L), and chuck open/close M-codes; removed wire sizes. |

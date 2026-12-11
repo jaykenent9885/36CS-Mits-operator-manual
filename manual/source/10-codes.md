@@ -155,8 +155,8 @@ Because each system controls several spindles, use M171–M175 to select the cor
 
 | M-code | Description |
 |:-----|:-------------------------------------------------------------------|
-| M10 | $1: main spindle clamp; $2: sub-spindle clamp |
-| M11 | $1: main spindle unclamp; $2: sub-spindle unclamp |
+| M10 | Chuck close (clamp). $1: main spindle; $2: sub-spindle |
+| M11 | Chuck open (unclamp). $1: main spindle; $2: sub-spindle |
 | M19 | $1: main spindle C-axis ON; $2: sub-spindle C-axis ON |
 | M20 | $1: main spindle C-axis OFF; $2: sub-spindle C-axis OFF |
 | M31 | Chuck unclamp; spindle 1 rotation speed limited to 500 rpm (limit set by Pr. 18002) |

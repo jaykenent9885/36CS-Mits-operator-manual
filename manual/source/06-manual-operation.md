@@ -186,8 +186,8 @@ Make sure the machine power is on and the machine is ready.
 
 1. Open the chuck by one of the following methods:
    - In MDI or Auto mode, enter:
-     - `M10` — left chuck open; `M11` — left chuck close
-     - `M210` — right chuck open; `M211` — right chuck close
+     - `M10` — left chuck close; `M11` — left chuck open
+     - `M210` — right chuck close; `M211` — right chuck open
    - In manual mode, press the **Chuck 1** or **Chuck 2** button.
 2. Insert the workpiece and close the chuck to hold it.
 

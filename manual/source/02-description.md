@@ -73,10 +73,10 @@ Read and follow all instructions in the manuals supplied by the machine manufact
 | Machine weight | 3,800 kg |
 | **Supply** | |
 | Electric power | 220 V, 3-phase, 31 kVA |
-| Air pressure | 0.6 bar |
+| Air pressure | 0.6 MPa |
 | **Tank capacity** | |
 | Hydraulic unit tank | 46 L |
-| Coolant tank | 240 L |
+| Coolant tank | 280 L |
 
 #### Standard Equipment
 

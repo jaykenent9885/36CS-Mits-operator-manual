@@ -8,18 +8,22 @@ then edit `manual/source/*.md` (or ask Claude to) and rebuild.
 
 Page numbers refer to the printed page numbers in the original PDF.
 
-## A. Values that conflict or look wrong (highest priority)
+## Resolved (confirmed by Ken, 2026-12-11)
+
+| # | Item | Decision | Change made |
+|:-:|:--|:--|:--|
+| 1 | Air pressure | 0.6 MPa is correct | Specifications now read 0.6 MPa (matches "above 80 psi" in 3.6). |
+| 2 | Coolant tank capacity | 280 L is correct | Specifications changed from 240 L to 280 L. |
+| 3–4 | Power cable / ground wire sizes | Not to be published | Wire sizes removed from 3.4.4 (now "Grounding"), from 5.3.1 (the 38 mm² step), and the "14mm²" labels were removed from the power connection diagram in 4.3. |
+| 8 | M10 / M11 | M10 closes the chuck, M11 opens it | 6.5 and the M-code list updated. M210/M211 in 6.5 were changed to the same pattern (M210 close, M211 open), because the $2 program example uses M211 before moving onto the part and M210 after. **Please confirm M210/M211.** |
+
+## A. Values that conflict or look wrong (still open)
 
 | # | Section | Issue | What the edited manual says now |
 |:-:|:--|:--|:--|
-| 1 | 2.2.1 Specifications (p. 15) vs. 3.6 Air unit (p. 30) | Air pressure is listed as **0.6 bar** (≈ 8.7 psi), but 3.6 requires **above 80 psi** (≈ 5.5 bar). 0.6 bar is almost certainly meant to be **0.6 MPa** (6 bar ≈ 87 psi). | Unchanged: "0.6 bar" and "above 80.0 psi". |
-| 2 | 2.2.1 (p. 15) vs. 3.5 Oil requirement (p. 29) | Coolant tank capacity is **240 L** in the specifications but **280 L** in the oil table. | Unchanged in both places. |
-| 3 | 3.4.4 Wire size (p. 27) | The inch conversions are wrong: 14 mm² is about 0.022 in², not "0.55 inch²"; the ground wire "0.055 inch²" is also wrong. | Inch values **removed**; only the 14 mm² values are kept. |
-| 4 | 3.4.4 (p. 27) vs. 5.3.1 step 2 (p. 40) | Main power wire is **14 mm²** in 3.4.4 but **38 mm²** in 5.3.1. | Unchanged in both places. |
 | 5 | 3.4.4 Grounding (p. 27) | Original: "The Grounding resistance should less than 100 OHMS if not possible ground the machine." The second half is unclear. | Shortened to "The grounding resistance must be less than 100 Ω." Please confirm the intended meaning. |
 | 6 | 3.3 Installation conditions (p. 26) | Humidity reads "Less than 30–95% (non-condensing)", which is unclear; section 1.2 and 3.3 item 2 say "less than 95%". | Written as "30–95% (non-condensing)". |
 | 7 | 3.3 (p. 26) | "Electromagnetic compatibility: Less than IEC 810 Level 3." IEC 810 does not look like the right standard (possibly IEC 801 / IEC 61000-4). | Unchanged. |
-| 8 | 6.5 Loading (p. 56) vs. 10.2 M-codes (p. 67) | 6.5 says **M10 = chuck open, M11 = chuck close**, and **M210/M211** for the right chuck. The M-code list says **M10 = clamp, M11 = unclamp** (for both $1 and $2) and has no M210/M211. | Unchanged in both places. |
 | 9 | 10.2 M-codes (p. 67–68) | **M70** is listed twice (cancel chuck-unclamp speed limit, and part ejector backward). **M91/M92** are listed both as tool life ON/OFF and as reserved M-codes 3 OFF / 4 ON. Alarms A6 and A35 refer to "M92" for tool life. | Unchanged; all entries kept. |
 | 10 | 10.1 G-codes (p. 62–63) | **G36** appears twice (circular thread cutting CCW, and "G36/G37" automatic tool length measurement). | Unchanged. |
 | 11 | 10.1 G-codes (p. 64–65) | **G98** was described as "Synchronous feed (feed per minute)". Feed per minute is asynchronous feed. | **Corrected** to "Asynchronous feed (feed per minute)". |

@@ -51,19 +51,10 @@ If the supply voltage in the building is higher than this, use a transformer to 
 
 Main power no-fuse breaker (NFB) specification: 220 V, 125 A.
 
-### 3.4.4 Power Supply Cable Size
+### 3.4.4 Grounding
 
-1. **Power cable** (recommended wire size):
-
-| Supply voltage | Wire size |
-|:--------------------------------------------|:----------------------------|
-| 200–230 V | 14 mm² |
-| 380–460 V | 14 mm² |
-
-2. **Grounding**
-   - Ground the machine by connecting the power supply cable to the PE terminal.
-   - Ground wire size: 14 mm².
-   - The grounding resistance must be less than 100 Ω.
+- Ground the machine by connecting the power supply cable to the PE terminal.
+- The grounding resistance must be less than 100 Ω.
 
 ### 3.4.5 Checking the Supply Voltage
 

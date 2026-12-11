@@ -59,15 +59,14 @@ Fill the pump case with hydraulic oil before first use to prevent abnormal noise
 ### 5.3.1 Before Power-On
 
 1. Make sure the power source is 3-phase 220 V AC. If it is not, a transformer must be used.
-2. Make sure 38 mm² wire is used for the main power connections.
-3. Make sure the earth (ground) wire is connected.
-4. Make sure the transport fixing blocks have been removed.
-5. Make sure the screws on the hydraulic chuck are tightened.
-6. Make sure the leveling bolts and nuts are secured.
-7. Make sure the protective covers and doors are in good condition.
-8. Make sure the coolant is at the normal level.
-9. Make sure the coolant and hydraulic hoses and connections are in good condition.
-10. Make sure there are no objects around the machine that could interfere with operation.
+2. Make sure the earth (ground) wire is connected.
+3. Make sure the transport fixing blocks have been removed.
+4. Make sure the screws on the hydraulic chuck are tightened.
+5. Make sure the leveling bolts and nuts are secured.
+6. Make sure the protective covers and doors are in good condition.
+7. Make sure the coolant is at the normal level.
+8. Make sure the coolant and hydraulic hoses and connections are in good condition.
+9. Make sure there are no objects around the machine that could interfere with operation.
 
 ### 5.3.2 After Power-On
 
