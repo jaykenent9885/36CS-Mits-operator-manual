@@ -90,8 +90,6 @@ High voltage is present inside the electrical cabinet and the operation panel. E
 
 ### 1.5.1 Hazards During Normal Operation
 
-![Potentially hazardous areas](images/fig-1-5-hazard-areas.png){width=90%}
-
 1. Hydraulic pump: high voltage; contact can cause electric shock.
 2. Lubrication pump: high voltage; contact can cause electric shock.
 3. Axis motors: high voltage; contact can cause electric shock.
